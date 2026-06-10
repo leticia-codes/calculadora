@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="https://img.icons8.com/plasticine/100/calculator.png " type="image/x-icon">
+   
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    </header>
+    <main>
+       
+        <br>
+        
+        <div class="Calculadora">
+            <input type="text" id="tela">
+            <!--DocumentelementbyID
+            mexemos no html através do id 
+            do elemento/tag com javascript-->
+
+            <div class="botoes"><!--container de botões-->
+                <div class="linha-botoes"><!--primeira linha -->
+                <button onclick="limparTela()"class="botao-limpar">C</button>
+                <button onclick="adicionarValor('/')"class="operador">/</button>
+                <button onclick="adicionarValor('*')" class="operador">X</button>
+                <button onclick="apagarUltimo()" id="del">Del</button>             
+              </div>
+              <!--segunda linha-->
+              <div class="linha-botoes"><!--terceira linha -->
+                <button onclick="adicionarValor('7')">7</button>
+                <button onclick="adicionarValor('8')">8</button>
+                <button onclick="adicionarValor('9')">9</button>
+                <button onclick="adicionarValor('-')" class="operador">-</button>  
+              </div>
+ 
+                <div class="linha-botoes"><!--quarta linha -->
+                    <button onclick="adicionarValor('4')">4</button>
+                    <button onclick="adicionarValor('5')">5</button>
+                    <button onclick="adicionarValor('6')">6</button>
+                    <button onclick="adicionarValor('+')" class="operador">+</button> 
+                </div> 
+
+                <div class="linha-botoes"><!--cinco linhas -->
+                        <button onclick="adicionarValor('1')">1</button>
+                        <button onclick="adicionarValor('2')">2</button>
+                        <button onclick="adicionarValor('3')">3</button>
+                        <button onclick="calcularResultado()"class="igual">=</button>
+                </div>
+                        
+                <div class="linha-botoes"><!--seis linhas -->
+                         <button onclick="adicionarValor('0')" class="zero">0</button>
+                          <button onclick="adicionarValor('.')">.</button>
+                           
+
+        
+    
+            </div>
+        </div>
+
+    </main>
+    <script src="./main.js"></script>   
+</body>
+</html>
